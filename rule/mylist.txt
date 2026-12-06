@@ -1,10 +1,6 @@
 !-------------黑名单---------------
 #反诈
 ||gjfzpt.cn^
-||fzapp-test-tyy.gjfzpt.cn^
-||oss.gjfzpt.cn^
-||fzapp.gjfzpt.cn^
-||fzapph5.gjfzpt.cn^
 ||eps.caict.ac.cn^
 ||gateway-papa.cloud.weizhi.com^
 #高通
