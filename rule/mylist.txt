@@ -17,3 +17,5 @@
 ||flash.sec.miui.com^
 #跳转
 ||xiiipanime.cyou^
+#放行
+@@||ii.gdt.qq.com^$important
