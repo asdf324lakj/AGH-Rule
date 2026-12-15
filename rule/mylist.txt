@@ -1,4 +1,6 @@
 !-------------黑白名单---------------
+#放行
+@@||ii.gdt.qq.com^$important
 #反诈
 ||gjfzpt.cn^
 ||eps.caict.ac.cn^
@@ -17,5 +19,5 @@
 ||flash.sec.miui.com^
 #跳转
 ||xiiipanime.cyou^
-#放行
-@@||ii.gdt.qq.com^$important
+#update
+||appupdate.189.cn^
