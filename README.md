@@ -13,6 +13,8 @@
 
 <li><a href="https://paileactivist.github.io/toolz/adblock.html">测试广告拦截率</a></li>
 
+[原项目地址](https://github.com/hululu1068/AdGuard-Rule) 
+
 #### 上游规则
 
 <details>
