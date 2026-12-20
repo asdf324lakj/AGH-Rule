@@ -1,5 +1,5 @@
 # Title: AdGuard、AdGuardHome广告过滤规则合并/去重 - hosts.txt
-# Update time: 2026-12-19 10:49:57
+# Update time: 2026-12-20 10:31:50
 # Expires: 24 hours
 # Total: 0
 # Repo URL:: https://github.com/asdf324lakj/AGH-Rule
