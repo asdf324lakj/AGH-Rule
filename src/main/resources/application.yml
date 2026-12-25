@@ -12,8 +12,8 @@ application:
   rule:
     #远程规则
     remote:
-      - 'https://raw.githubusercontent.com/TG-Twilight/AWAvenue-Ads-Rule/main/AWAvenue-Ads-Rule.txt'  #AWAvenue 秋风规则
-      - 'https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/adblock/pro.mini.txt' #hagezi 的pro.mini
+      - 'https://gcore.jsdelivr.net/gh/TG-Twilight/AWAvenue-Ads-Rule@main/AWAvenue-Ads-Rule.txt' #AWAvenue秋风规则
+      - 'https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/adblock/pro.mini.txt' #hagezi的pro.mini
 
     #本地规则
     local: #本地规则请将文件移动到项目路径rule目录中
