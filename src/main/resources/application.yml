@@ -12,7 +12,7 @@ application:
   rule:
     #远程规则
     remote:
-      - 'https://gcore.jsdelivr.net/gh/TG-Twilight/AWAvenue-Ads-Rule@main/AWAvenue-Ads-Rule.txt' #AWAvenue秋风规则
+      - 'https://raw.githubusercontent.com/TG-Twilight/AWAvenue-Ads-Rule/main/AWAvenue-Ads-Rule.txt' #AWAvenue秋风规则
       - 'https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/adblock/pro.mini.txt' #hagezi的pro.mini
 
     #本地规则
