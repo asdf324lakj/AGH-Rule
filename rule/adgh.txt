@@ -1,11 +1,11 @@
 # Title: AdGuard、AdGuardHome广告过滤规则合并/去重 - adgh.txt
-# Update time: 2026-12-26 14:26:31
+# Update time: 2026-12-26 15:02:07
 # Expires: 24 hours
-# Total: 124543
+# Total: 124557
 # Repo URL:: https://github.com/asdf324lakj/AGH-Rule
 
 ###################################   合并/去重自以下规则   ####################################
-# - 'https://gcore.jsdelivr.net/gh/TG-Twilight/AWAvenue-Ads-Rule@main/AWAvenue-Ads-Rule.txt'
+# - 'https://raw.githubusercontent.com/TG-Twilight/AWAvenue-Ads-Rule/main/AWAvenue-Ads-Rule.txt'
 # - 'https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/adblock/pro.mini.txt'
 # - 'mylist.txt'
 ###############################################################################################
@@ -46,6 +46,7 @@
 ||ad.jia.360.cn^
 ||ad.life.360.cn^
 ||ad.maoyan.com^
+||ad.nbxskeji.com^
 ||ad.partner.gifshow.com^
 ||ad.player.baidu.com^
 ||ad.qingting.fm^
@@ -308,10 +309,12 @@
 ||c.bidtoolads.com^
 ||c.etoolads.cn^
 ||c.evidon.com^
+||c.gdt.qq.com^
 ||c.gj.qq.com^
 ||c.kuaiduizuoye.com^
 ||c.sayhi.360.cn^
 ||c2.gdt.qq.com^
+||c3.gdt.qq.com^
 ||canvas-cdn.gdt.qq.com^
 ||catalog.fjwhcbsh.com^
 ||cbjs.baidu.com^
@@ -710,6 +713,7 @@
 ||recmd-cmp.hismarttv.com^
 ||recommend-drcn.hms.dbankcloud.cn^
 ||report.dxunion.cn^
+||report.shunchangzhixing.com^
 ||report.tencentmusic.com^
 ||report.tv.kohesport.qq.com^
 ||res.hubcloud.com.cn^
@@ -741,6 +745,7 @@
 ||saxysec.com^
 ||scs.openspeech.cn^
 ||sdk-ab-config.qquanquan.com^
+||sdk-adx.shanghailingye.cn^
 ||sdk-cache.video.ptqy.gitv.tv^
 ||sdk-track.66mobi.com^
 ||sdk.1rtb.net^
@@ -764,6 +769,7 @@
 ||sdkconfig.ad.xiaomi.com^
 ||sdkconfig.play.aiseet.atianqi.com^
 ||sdkconfig.video.qq.com^
+||sdkg.fancyapi.com^
 ||sdklog.zhangyuyidong.cn^
 ||sdkoptedge.chinanetcenter.com^
 ||sdkreport.e.qq.com^
@@ -781,6 +787,7 @@
 ||service.vmos.cn^
 ||sf16-static.i18n-pglstatp.com^
 ||sf3-fe-tos.pglstatp-toutiao.com^
+||sf6-fe-tos.pglstatp-toutiao.com^
 ||shihuo-new.log.shihuocdn.cn^
 ||shihuo.log.shihuocdn.cn^
 ||shouji.sogou.com^
@@ -801,6 +808,7 @@
 ||stat.y.qq.com^
 ||static-s.iqiyi.com^
 ||static.ads-twitter.com^
+||static.fancyapi.com^
 ||statichf.shihuocdn.cn^
 ||statics.woozooo.com^
 ||stats.wp.com^
@@ -841,6 +849,7 @@
 ||tj.video.qq.com^
 ||tk.anythinktech.com^
 ||tk.statisticslinks.com^
+||tm.sigmob.cn^
 ||tmead.y.qq.com^
 ||tmeadcomm.y.qq.com^
 ||tmfmazu-wangka.m.qq.com^
@@ -877,6 +886,7 @@
 ||tracking-adnet.vivo.com.cn^
 ||tracking.miui.com^
 ||tracking.rus.miui.com^
+||tstatic.66mobi.com^
 ||tuiguang.meitu.com^
 ||tvapp.hpplay.cn^
 ||tvuser-ch.cedock.com^
@@ -892,6 +902,7 @@
 ||uedas.qidian.com^
 ||uhabo.com^
 ||ulog-sdk.gifshow.com^
+||ulog-sdk.ksapisrv.com^
 ||ulogjs.gifshow.com^
 ||ulogs.umeng.com^
 ||ulogs.umengcloud.com^
@@ -900,6 +911,7 @@
 ||umini.shujupie.com^
 ||union-mlog.bigda.com^
 ||union-record.oss-cn-zhangjiakou.aliyuncs.com^
+||union.eff.qq.com^
 ||unityads.unity3d.com^
 ||upc.zztfly.com^
 ||update.avlyun.sec.miui.com^
@@ -913,6 +925,7 @@
 ||v.110route.cn^
 ||v.adintl.cn^
 ||v.adx.hubcloud.com.cn^
+||v.gdt.qq.com^
 ||v1-ad.video.yximgs.com^
 ||v2-ad.video.yximgs.com^
 ||v2-api-channel-launcher.hismarttv.com^
@@ -921,6 +934,7 @@
 ||v2mi.gdt.qq.com^
 ||v3-ad.video.yximgs.com^
 ||v3.gdt.qq.com^
+||v3mi.gdt.qq.com^
 ||vd6.l.qq.com^
 ||vi.l.qq.com^
 ||video-ad.sm.cn^
